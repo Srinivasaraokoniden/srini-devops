@@ -1,4 +1,4 @@
-# install mini kube on wsl 2
+# Install mini kube on wsl 2
 
 system requiremets to install wsl2 on windows
 
